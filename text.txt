@@ -1,0 +1,9 @@
+firstName 
+lastname
+email 
+mobile num
+age
+country
+gender 
+
+/user/add-user
